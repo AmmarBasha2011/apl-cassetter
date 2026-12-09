@@ -1,20 +1,20 @@
 {
-  "name": "cassetter",
-  "package": "cassetter",
-  "version": "1.0.0",
-  "title": "مكتبة cassetter — مكتبة cassetter للغة APL للغة APL",
-  "description": "مكتبة cassetter للغة APL. كلمات عربية للغة APL تلف حزمة cassetter.",
-  "entry": "cassetter_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cassetter"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cassetter"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cassetter"
+ "name": "cassetter",
+ "package": "cassetter",
+ "version": "1.0.0",
+ "title": "مكتبة cassetter للغة APL",
+ "description": "مكتبة cassetter للغة APL. كلمات عربية للغة APL تلف حزمة cassetter.",
+ "entry": "cassetter_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cassetter"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cassetter"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cassetter"
 }
