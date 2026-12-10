@@ -3,7 +3,7 @@
  "package": "cassetter",
  "version": "1.0.0",
  "title": "مكتبة cassetter للغة APL",
- "description": "مكتبة cassetter للغة APL. كلمات عربية للغة APL تلف حزمة cassetter.",
+ "description": "تسجيل طلبات HTTP وإعادة تشغيلها في الاختبارات بأسماء عربية: إدارة الكاسيت واستخدامه.",
  "entry": "cassetter_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
